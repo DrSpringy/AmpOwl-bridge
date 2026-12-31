@@ -1,0 +1,7 @@
+/* RAK4631 modules come with the UF2 bootloader and SoftDevice 6: the program goes after it, at 0x26000. */
+/delete-node/ &boot_partition;
+/delete-node/ &slot0_partition;
+/delete-node/ &slot1_partition;
+/delete-node/ &storage_partition;
+
+#include <common/nordic/nrf52840_partition_uf2_sdv6.dtsi>
